@@ -1,4 +1,4 @@
-# King's Field Additional I (PSP) English translation v1.0.1
+# King's Field Additional I (PSP) English translation v1.0.2
 
 An unofficial fan translation patch for **King's Field Additional I** (キングスフィールド アディショナルI).
 It contains only the changes to the game's disc image, not the game. You need your own disc image
@@ -8,11 +8,11 @@ Additional I is a first-person dungeon crawler in the King's Field series, creat
 It has a town, gambling games, and twelve floors to explore.
 
 Ten years after the Verdite Turmoil, a young mercenary wakes from a year-long sleep to find his
-company wiped out in the Labyrinth beneath the Holy Land of Rikistria. In the town of Trauzit, above
+company destroyed in the Labyrinth beneath the Holy Land of Rikistria. In the town of Trauzit, above
 the Labyrinth where the exiled "Plunder King" is said to hide, he goes back down alone to learn what
 became of his comrades.
 
-**[Download the patch (v1.0.1)](https://github.com/suddenlythis/kings-field-additional-i-psp-english/releases/tag/v1.0.1)**
+**[Download the patch (v1.0.2)](https://github.com/suddenlythis/kings-field-additional-i-psp-english/releases/tag/v1.0.2)**
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
 
 <p align="center">
@@ -21,7 +21,7 @@ became of his comrades.
 
 ## Progress
 
-Version 1.0.1: all the text, the pictures with text and the movie captions are translated.
+Version 1.0.2: all the text, the pictures with text and the movie captions are translated.
 
 | Area | Status | Details |
 |---|---|---|
@@ -148,6 +148,7 @@ if you can.
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.0.2 | 2026-12-12 | Clearer wording for two captions in the opening movie |
 | v1.0.1 | 2026-12-12 | Item info boxes use PR, FR, WN and LT for Pierce, Fire, Wind and Light, because a capital I looked like a 1 in the game font ("FI00" read as "F100") |
 | v1.0 | 2026-12-12 | First release. All text, pictures with text, movie captions |
 
