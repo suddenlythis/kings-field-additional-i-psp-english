@@ -1,4 +1,4 @@
-# Installing the King's Field Additional I English translation (v1.0.3)
+# Installing the King's Field Additional I English translation (v1.0.4)
 
 The download contains only the changes to the game's disc image, not the game. You need your own
 disc image of King's Field Additional I (Japan, Asia), the Redump dump.
@@ -21,7 +21,7 @@ disc image of King's Field Additional I (Japan, Asia), the Redump dump.
 
 | File | What it is |
 |---|---|
-| `KingsFieldAdditionalI-EN-v1.0.3.xdelta` | The patch, for the `.iso` |
+| `KingsFieldAdditionalI-EN-v1.0.4.xdelta` | The patch, for the `.iso` |
 | `README.txt` | The release notes, with these steps |
 
 ## How to apply
@@ -29,13 +29,13 @@ disc image of King's Field Additional I (Japan, Asia), the Redump dump.
 ### With Delta Patcher
 
 1. Original file = your `King's Field - Additional I (Japan, Asia).iso`
-2. XDelta patch = `KingsFieldAdditionalI-EN-v1.0.3.xdelta`
+2. XDelta patch = `KingsFieldAdditionalI-EN-v1.0.4.xdelta`
 3. Tick Backup original file in the settings, then Apply patch.
 
 ### With the command line
 
 ```
-xdelta3 -d -B 1073741824 -s "King's Field - Additional I (Japan, Asia).iso" KingsFieldAdditionalI-EN-v1.0.3.xdelta "King's Field - Additional I (English).iso"
+xdelta3 -d -B 1073741824 -s "King's Field - Additional I (Japan, Asia).iso" KingsFieldAdditionalI-EN-v1.0.4.xdelta "King's Field - Additional I (English).iso"
 ```
 
 The `-B` option is needed because the image is large. Without it xdelta3 stops with an error.
@@ -46,7 +46,7 @@ The patched file is 809,369,600 bytes, the same size as the original, with this 
 
 | File | SHA-1 after patching |
 |---|---|
-| Patched `.iso` | `53682aaacdea1f265ff42a6add79f9c9c3b1c88d` |
+| Patched `.iso` | `908a61e2206ef0cb6b37fe561bead649611f2a04` |
 
 ## After patching
 
