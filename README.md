@@ -100,6 +100,9 @@ save the result as a new `.iso`. The image is large, so xdelta3 needs the `-B` o
 Full instructions, with the checksums to verify your image and the result, are in
 [INSTALL.md](INSTALL.md).
 
+Updating from an earlier version of the patch? Apply the new patch to the original Japanese
+`.iso` again, not to an image you have already patched.
+
 ## About this translation
 
 **Names.** Names follow the earlier English King's Field games where the series shares them
